@@ -1,0 +1,35 @@
+1. Gestión de Archivos y Sistema (Fundamentales)
+ls -la`: Lista todos los archivos, incluyendo los ocultos y detalles, en el directorio actual.
+cd [directorio]: Cambia de directorio (por ejemplo, cd /home/ o cd .. para subir de nivel).
+pwd: Imprime el directorio de trabajo, útil para saber dónde estás.
+mkdir [nombre]: Crea un nuevo directorio.
+rm -rf [archivo/carpeta]: Elimina forzosamente archivos o directorios.
+cp [origen] [destino]: Copia archivos o directorios.
+mv [origen] [destino]: Mueve o renombra archivos/directorios.
+grep "[texto]" [archivo]: Busca texto dentro de archivos. 
+Stackify
+Stackify
+ +5
+2. Comandos de Red (Indispensables para Pentesting)
+ifconfig o ip a: Muestra u oculta interfaces de red, IPs y direcciones MAC.
+iwconfig: Muestra interfaces inalámbricas (Wi-Fi).
+ping [host]: Comprueba la conectividad con un host.
+netstat -tulpn: Muestra los puertos activos y los servicios escuchando. 
+Stackify
+Stackify
+ +4
+
+3. Seguridad y Herramientas de Hacking
+nmap -sV -O [IP]: Escaneo de red para descubrir hosts y detectar servicios/sistemas operativos.
+msfconsole: Inicia la consola del framework Metasploit para la explotación.
+aircrack-ng: Suite de herramientas para seguridad de redes inalámbricas.
+hydra: Herramienta de fuerza bruta para contraseñas.
+sqlmap: Automatiza la detección e inyección de fallos SQL.
+john: Herramienta para descifrar contraseñas. 
+Stackify
+Stackify
+ +4
+4. Gestión de Permisos y Paquetes
+sudo [comando]: Ejecuta comandos con permisos de superusuario (root).
+chmod +x [archivo]: Otorga permisos de ejecución a un script o binario.
+apt update && apt upgrade: Actualiza la lista de paquetes y el sistema
