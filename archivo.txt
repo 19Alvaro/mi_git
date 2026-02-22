@@ -1,0 +1,34 @@
+1. Escaneos Básicos y de Puertos 
+Escaneo rápido de puertos principales: nmap -F <target> - Escanea los 100 puertos más comunes para mayor rapidez.
+Escanear puertos específicos: nmap -p 22,80,443 <target> - Define puertos específicos.
+Escanear todos los puertos (65535): nmap -p- <target> - Escanea el rango total de puertos TCP.
+Escaneo de puertos UDP: nmap -sU <target> - Escanea puertos UDP (más lento que TCP). 
+CBT Nuggets
+CBT Nuggets
+ +3
+2. Detección de Servicios y Sistema Operativo
+Detección de versiones de servicios: nmap -sV <target> - Determina qué versión de software está corriendo en el puerto.
+Detección de Sistema Operativo: nmap -O <target> - Intenta identificar el sistema operativo del objetivo.
+Escaneo agresivo: nmap -A <target> - Activa detección de SO, versiones, script scanning y traceroute. 
+Exam-Labs
+Exam-Labs
+ +4
+3. Técnicas de Escaneo
+Escaneo TCP SYN (rápido y sigiloso): sudo nmap -sS <target> - Es el escaneo por defecto con sudo, no completa la conexión TCP.
+Escaneo TCP Connect: nmap -sT <target> - Completa la conexión (usado si no tienes privilegios de root). 
+YouTube
+YouTube
+ +4
+4. Descubrimiento de Red (Host Discovery)
+Escaneo de lista (Ping scan): nmap -sn <target_subnet> - Identifica qué equipos están activos sin escanear puertos.
+Escanear sin ping: nmap -Pn <target> - Trata al host como activo, útil si el objetivo bloquea ICMP. 
+Hack The Box
+Hack The Box
+ +4
+5. Salida y Verbose
+Aumentar la información mostrada: nmap -v <target> - Muestra detalles en tiempo real (puedes usar -vv para más detalle).
+Guardar resultados: nmap -oA <nombre_archivo> <target> - Guarda en formato normal, XML y grepeable. 
+csirt-cv
+csirt-cv
+ +1
+Ejemplo de uso completo:
